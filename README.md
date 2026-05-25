@@ -6,6 +6,8 @@ A whimsical implementation of the Miracle Sort algorithm, using **memory hacking
 
 Miracle Sort is a theoretical sorting algorithm that relies on cosmic rays to randomly flip bits in memory until the array becomes sorted. This implementation simulates this process using direct memory manipulation via P/Invoke to a native C++ DLL.
 
+> **NOTE:** This project contains raw pointer de-referencing, which is an undefined behavior in C++ code. Use the project with caution.
+
 ### How It Works
 
 1. **Memory Hacking**: Uses `peek_mem` and `poke_mem` functions from a C++ DLL to read/write bytes directly to memory addresses

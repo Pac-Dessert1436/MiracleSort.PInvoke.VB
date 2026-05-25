@@ -10,16 +10,14 @@ Friend Module Program
     ''' </summary>
     ''' <param name="addr">The memory address to write to.</param>
     ''' <param name="val">The byte value to write.</param>
-    Private Declare Unicode Sub Poke Lib "memory_hack.dll" Alias "poke_mem" _
-        (addr As IntPtr, val As Byte)
+    Private Declare Ansi Sub Poke Lib "memory_hack.dll" Alias "poke_mem" (addr As IntPtr, val As Byte)
 
     ''' <summary>
     ''' Reads a byte from memory at the specified address.
     ''' </summary>
     ''' <param name="addr">The memory address to read from.</param>
     ''' <returns>The byte value read from memory.</returns>
-    Private Declare Unicode Function Peek Lib "memory_hack.dll" Alias "peek_mem" _
-        (addr As IntPtr) As Byte
+    Private Declare Ansi Function Peek Lib "memory_hack.dll" Alias "peek_mem" (addr As IntPtr) As Byte
 #End Region
 
     ''' <summary>
